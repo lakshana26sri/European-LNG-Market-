@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+*.duckdb
+data/processed/fred_prices_local.csv
+outputs/05_price_analysis.csv
+figures/04_price_context.png
+reports/LNG_Market_Briefing_with_IMF_local.pdf
